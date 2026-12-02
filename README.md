@@ -1,6 +1,6 @@
 # CMIP6-ICESat2-SeaIce-Petty-2025
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15849469.svg)](https://doi.org/10.5281/zenodo.15849469)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15849468.svg)](https://doi.org/10.5281/zenodo.15849468)
 
 This repository contains the analysis code and data processing for [Petty et al. (2025)](https://egusphere.copernicus.org/preprints/2025/egusphere-2025-766/), including comparisons of CMIP6 model outputs with ICESat-2 sea ice freeboard and thickness and OSI SAF sea ice concentration.
 
